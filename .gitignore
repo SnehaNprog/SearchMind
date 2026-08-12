@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# Data & models
+data/
+models/
+*.parquet
+*.faiss
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
